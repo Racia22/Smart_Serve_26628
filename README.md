@@ -63,23 +63,5 @@ Every single one of the 8 tables supports full Create, Read, Update (PUT/PATCH),
     mvn clean spring-boot:run
     ```
 
----
 
-## 🧪 Testing with Postman
 
-We have provided an **Exhaustive Testing Suite** to verify all requirements:
-
-1.  **Import**: `SmartServe_Full_CRUD.json` into Postman.
-2.  **Real API URLs**: Every endpoint is pre-configured with `http://localhost:8082`.
-3.  **Automatic ID Tracking**: The collection uses scripts to pass IDs between requests automatically. 
-4.  **Sequential Test**: Follow folders 1 through 8 to setup a complete working environment in 2 minutes.
-
----
-
-## 📖 Evaluation Guides
--   [Viva Preparation Guide](viva_guide.md)
--   [ERD Design Logic](erd_guide.md)
--   [API URL Checklist](Postman_Test_Data.md)
-
----
-Developed as part of the Advanced Java Assessment. 🌻
